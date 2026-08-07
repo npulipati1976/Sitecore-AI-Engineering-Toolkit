@@ -2,71 +2,73 @@
 
 **Engineering AI-first Sitecore solutions.**
 
-The Sitecore AI Engineering Toolkit is a practical open-source framework for AI-assisted Sitecore engineering, combining engineering guidance, reusable Instructions, Skills, Agent workflows, architecture patterns, validation, and enterprise governance.
+The Sitecore AI Engineering Toolkit is an open-source engineering framework for AI-assisted Sitecore development. It combines Context Engineering, reusable Skills, Agent workflows, Validation practices, architecture guidance, and human governance to help teams use AI with greater consistency and engineering discipline.
 
-It is designed as **the engineering playbook for AI-assisted Sitecore development**, not simply a prompt collection.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release: v0.3.1](https://img.shields.io/badge/Release-v0.3.1-2f6f9f.svg)](docs/releases/v0.3.1.md)
+![Project status: Active Development](https://img.shields.io/badge/Status-Active%20Development-orange.svg)
+![Sitecore: XM/XP 10.x](https://img.shields.io/badge/Sitecore-XM%2FXP%2010.x-dc291e.svg)
+![AI Engineering](https://img.shields.io/badge/AI-Engineering-6f42c1.svg)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-## Why it exists
+## What is this?
 
-Enterprise Sitecore teams need more than isolated AI experiments. Useful AI-assisted work depends on shared architecture rules, intentional context, repeatable procedures, validation evidence, governance, and accountable human review.
+This toolkit is an engineering framework, not simply a prompt library. It provides shared rules, repeatable procedures, planning and review roles, and evidence-based Validation for AI-assisted Sitecore work.
 
-The toolkit is Sitecore-specific in engineering depth and AI-tool-neutral in its core principles where practical. Tool-specific guidance may be added where supported.
+Its core engineering principles are tool-neutral where practical. Sitecore-specific guidance adds the domain depth needed for Sitecore XM/XP 10.x, .NET Framework MVC, Helix, and Sitecore Content Serialization solutions. Current tool-specific guidance focuses on GitHub Copilot in Visual Studio Code and Visual Studio.
 
-## Guiding Principles
+## Why this project?
 
-- Architecture before implementation
-- Verification before completion
-- Reusable knowledge over one-off prompts
-- Human oversight for critical decisions
-- Enterprise-ready engineering practices
+AI usage often varies between developers, encourages one-off prompting, and can introduce architectural drift when repository context and Validation are missing. The toolkit turns reusable engineering knowledge into a consistent workflow without removing human accountability.
 
-AI does not replace engineering discipline; it amplifies it.
+Read [Why This Project](docs/overview/WHY_THIS_PROJECT.md) for the full rationale.
 
-## Initial scope
+## Engineering Model
 
-- Sitecore XM and XP 10.x
-- Sitecore MVC on .NET Framework
-- Helix architecture
-- Sitecore Content Serialization
-- GitHub Copilot in Visual Studio Code and Visual Studio
-- PowerShell validation
-- Azure DevOps-friendly workflows
+```text
+Context -> Agent -> Skill -> Tools -> Validation -> Human Approval
+```
 
-Current tool-specific guidance focuses on GitHub Copilot. Codex, Cursor, Claude Code, and other adapters may be explored in later phases; no unimplemented compatibility is implied.
+- **Context** determines what the AI knows.
+- **Agent** determines what should happen next.
+- **Skill** defines how the task is performed.
+- **Tools** execute actions.
+- **Validation** provides evidence.
+- **Humans** remain accountable for high-impact decisions.
 
-## Documentation
-
-Start with the **[Documentation Index](docs/README.md)**.
-
-Key resources:
-
-- [Project Vision](docs/overview/PROJECT_VISION.md)
-- [Why This Project](docs/overview/WHY_THIS_PROJECT.md)
-- [Toolkit Architecture](docs/overview/ARCHITECTURE.md)
-- [AI Engineering Glossary](docs/overview/AI_ENGINEERING_GLOSSARY.md)
-- [AI Engineering Specifications](docs/README.md#ai-engineering-specifications)
-- [Roadmap](docs/overview/ROADMAP.md)
-- [Getting Started](docs/getting-started/README.md)
-
-## Repository structure
-
-| Path | Purpose |
-| --- | --- |
-| [`.github/`](.github/) | Repository and path-specific Instructions, issue forms, and contribution templates |
-| [`docs/`](docs/README.md) | Engineering guidance, architecture, terminology, and roadmap |
-| [`examples/`](examples/) | Standards for future reference implementations |
-| [`scripts/`](scripts/) | Standards for future validation tooling |
-
-## Project status
-
-Version 0.3 adds six governed Skills, two read-only Sitecore Agents, and an end-to-end MVC workflow on top of the repository's specifications and Copilot Instructions. Validation tooling and broader reference implementations remain phased roadmap capabilities.
+See the [Toolkit Architecture](docs/overview/ARCHITECTURE.md) for the complete model.
 
 ## What's Available
 
-- [Six Sitecore engineering Skills](docs/skills/README.md)
+- [Repository-wide Copilot Instructions](.github/copilot-instructions.md) and [path-specific Sitecore Instructions](.github/instructions/)
+- [Context Engineering](docs/ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md), [Skill](docs/ai-engineering/SKILL_SPECIFICATION.md), [Agent](docs/ai-engineering/AGENT_SPECIFICATION.md), and [Validation](docs/ai-engineering/VALIDATION_SPECIFICATION.md) specifications
+- [Six core Sitecore Skills](docs/skills/README.md)
 - [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md)
 - [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
-- [End-to-End MVC Component Workflow](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
+- [End-to-End Sitecore MVC Workflow](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
+
+## Start Here
+
+**[Start Here](START_HERE.md)** is the recommended entry point for new users who want to apply the toolkit to an existing Sitecore repository.
+
+## Documentation
+
+The [Documentation portal](docs/README.md) is the canonical index. It provides access to the Project Vision, AI Engineering specifications, Skills, example workflow, and roadmap.
+
+## Guiding Principles
+
+- Repository evidence over model assumptions
+- Context before implementation
+- Architecture before code
+- Completion requires evidence
+- Reusable knowledge over repeated prompting
+- Human accountability at high-impact boundaries
+
+## Project Status
+
+Current release: **v0.3.1 — Repository Polish**
+
+The toolkit is actively evolving. Core formats and interfaces may continue to improve before v1.0; see the [roadmap](docs/overview/ROADMAP.md) and [v0.3.1 release notes](docs/releases/v0.3.1.md).
 
 ## Contributing
 
