@@ -12,4 +12,4 @@ Future scripts should:
 - work locally and in Azure DevOps-friendly pipelines where practical; and
 - include usage examples and validation coverage.
 
-Milestone 1 contains no executable scripts. See the [project roadmap](../docs/02-project-roadmap.md) for the planned validation toolkit.
+The repository does not yet contain executable scripts. See the [project roadmap](../docs/overview/ROADMAP.md) for the planned validation toolkit.

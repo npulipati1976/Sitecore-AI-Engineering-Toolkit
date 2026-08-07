@@ -11,4 +11,4 @@ Examples added in later milestones should:
 - avoid production credentials, connection strings, tokens, client data, licensed Sitecore files, and proprietary client or employer code; and
 - include enough context and expected results to be independently reviewed.
 
-Milestone 1 does not include application code, prompts, skills, or agent definitions. See the [project roadmap](../docs/02-project-roadmap.md) for planned additions.
+The repository does not yet include application code, prompts, skills, or agent definitions. See the [project roadmap](../docs/overview/ROADMAP.md) for planned additions.

@@ -1,81 +1,75 @@
 # Sitecore AI Engineering Toolkit
 
-An open-source, community-maintained toolkit for applying AI-assisted engineering, GitHub Copilot, agent workflows, reusable skills and prompts, loop engineering, and validation practices to Sitecore development and architecture.
+**Engineering AI-first Sitecore solutions.**
 
-## The problem
+The Sitecore AI Engineering Toolkit is a practical open-source framework for AI-assisted Sitecore engineering, combining engineering guidance, reusable Instructions, Skills, Agent workflows, architecture patterns, validation, and enterprise governance.
 
-AI assistants can accelerate engineering, but useful output depends on clear context, bounded tasks, architectural constraints, and reliable validation. Sitecore teams must also account for platform topology, .NET Framework conventions, Helix boundaries, serialization safety, security, and enterprise delivery workflows. General AI guidance rarely addresses these concerns together.
+It is designed as **the engineering playbook for AI-assisted Sitecore development**, not simply a prompt collection.
 
-This toolkit aims to provide practical patterns that help engineers use AI assistance without replacing technical judgment or established quality controls.
+## Why it exists
 
-## Loop engineering
+Enterprise Sitecore teams need more than isolated AI experiments. Useful AI-assisted work depends on shared architecture rules, intentional context, repeatable procedures, validation evidence, governance, and accountable human review.
 
-Loop engineering is an iterative working model:
+The toolkit is Sitecore-specific in engineering depth and AI-tool-neutral in its core principles where practical. Tool-specific guidance may be added where supported.
 
-1. Define the outcome, context, constraints, and acceptance criteria.
-2. Ask an AI assistant or engineering tool to propose or implement a bounded change.
-3. Run deterministic checks and inspect the evidence.
-4. Feed findings back into the context, instructions, or implementation.
-5. Repeat until the acceptance criteria are satisfied and a human reviewer approves the result.
+## Guiding Principles
 
-The loop combines probabilistic assistance with repeatable validation. Engineers remain accountable for correctness, architecture, security, licensing, performance, accessibility, and operations.
+- Architecture before implementation
+- Verification before completion
+- Reusable knowledge over one-off prompts
+- Human oversight for critical decisions
+- Enterprise-ready engineering practices
+
+AI does not replace engineering discipline; it amplifies it.
 
 ## Initial scope
 
-- Sitecore XM and XP 10.x;
-- Sitecore MVC on .NET Framework;
-- Helix architecture;
-- Sitecore Content Serialization;
-- GitHub Copilot in Visual Studio Code and Visual Studio;
-- PowerShell validation; and
-- Azure DevOps-friendly workflows.
+- Sitecore XM and XP 10.x
+- Sitecore MVC on .NET Framework
+- Helix architecture
+- Sitecore Content Serialization
+- GitHub Copilot in Visual Studio Code and Visual Studio
+- PowerShell validation
+- Azure DevOps-friendly workflows
 
-The project remains vendor-neutral where practical while documenting concrete support for these tools and platforms.
+Current tool-specific guidance focuses on GitHub Copilot. Codex, Cursor, Claude Code, and other adapters may be explored in later phases; no unimplemented compatibility is implied.
+
+## Documentation
+
+Start with the **[Documentation Index](docs/README.md)**.
+
+Key resources:
+
+- [Project Vision](docs/overview/PROJECT_VISION.md)
+- [Why This Project](docs/overview/WHY_THIS_PROJECT.md)
+- [Toolkit Architecture](docs/overview/ARCHITECTURE.md)
+- [AI Engineering Glossary](docs/overview/AI_ENGINEERING_GLOSSARY.md)
+- [Roadmap](docs/overview/ROADMAP.md)
+- [Getting Started](docs/getting-started/README.md)
 
 ## Repository structure
 
 | Path | Purpose |
 | --- | --- |
-| [`.github/`](.github/) | Issue and pull request templates |
-| [`docs/`](docs/) | Getting-started guidance and roadmap |
-| [`examples/`](examples/) | Standards for future reference examples |
-| [`scripts/`](scripts/) | Standards for future validation utilities |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution workflow and content requirements |
-| [`SECURITY.md`](SECURITY.md) | Private vulnerability reporting guidance |
-
-## Planned capabilities
-
-- AI-assisted engineering practices tailored to Sitecore work;
-- GitHub Copilot guidance for Visual Studio Code and Visual Studio;
-- reusable agent workflows, prompts, and skills;
-- loop-engineering patterns with human-review checkpoints;
-- PowerShell validation utilities and evidence-oriented output;
-- Sitecore MVC, Helix, and serialization examples; and
-- local and Azure DevOps-friendly quality workflows.
-
-See the [project roadmap](docs/02-project-roadmap.md) for milestone boundaries. Copilot instructions, agents, prompts, skills, executable scripts, and application code are intentionally excluded from Milestone 1.
-
-## Getting started
-
-1. Read the [getting-started guide](docs/01-getting-started.md).
-2. Review the [roadmap](docs/02-project-roadmap.md).
-3. Select a bounded practice or future example relevant to your Sitecore environment.
-4. Read the [contribution guide](CONTRIBUTING.md) before proposing a change.
+| [`.github/`](.github/) | Repository and path-specific Instructions, issue forms, and contribution templates |
+| [`docs/`](docs/README.md) | Engineering guidance, architecture, terminology, and roadmap |
+| [`examples/`](examples/) | Standards for future reference implementations |
+| [`scripts/`](scripts/) | Standards for future validation tooling |
 
 ## Project status
 
-Milestone 1 establishes repository documentation, governance, templates, and quality expectations. The toolkit is in an early foundation stage and does not yet provide executable validation scripts, application examples, Copilot instructions, agents, prompts, or skills.
+The repository provides its foundation, governance, documentation architecture, and initial GitHub Copilot Instructions. Context Engineering, Loop Engineering, Skills, Agents, Engineering Templates, validation tooling, and reference implementations are phased roadmap capabilities.
 
 ## Contributing
 
-Community contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), follow the [Code of Conduct](CODE_OF_CONDUCT.md), and use the issue templates for bugs or proposals. Never submit proprietary client or employer material.
+Community contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), follow the [Code of Conduct](CODE_OF_CONDUCT.md), and never submit proprietary client or employer material.
 
-Security concerns should follow the private process in [SECURITY.md](SECURITY.md), not a public issue.
+Report security concerns through the private process in [SECURITY.md](SECURITY.md), not a public issue.
 
 ## Disclaimer
 
-This is an independent community project. It is not affiliated with or endorsed by Sitecore, GitHub, Microsoft, or OpenAI. Product and company names may be trademarks of their respective owners. Guidance in this repository is provided without warranty and does not replace vendor documentation, licensing terms, security review, or professional judgment.
+This is an independent community project. It is not affiliated with or endorsed by Sitecore, GitHub, Microsoft, or OpenAI. Product and company names may be trademarks of their respective owners. Guidance is provided without warranty and does not replace vendor documentation, licensing terms, security review, or professional judgment.
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Niranjan Pulipati.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 VedanX Solutions LLC.

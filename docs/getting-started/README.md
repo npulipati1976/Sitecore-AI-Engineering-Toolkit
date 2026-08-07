@@ -17,10 +17,10 @@ Not every contribution or example will require every tool.
 
 ## Explore the repository
 
-1. Read the project [README](../README.md) for scope, principles, and planned capabilities.
-2. Review the [roadmap](02-project-roadmap.md) to understand milestone boundaries.
-3. Read the [contribution guide](../CONTRIBUTING.md) before proposing changes.
-4. Review the [security policy](../SECURITY.md) before sharing logs, configurations, or examples.
+1. Read the project [README](../../README.md) for scope, principles, and planned capabilities.
+2. Review the [project vision](../overview/PROJECT_VISION.md) and [roadmap](../overview/ROADMAP.md).
+3. Read the [contribution guide](../../CONTRIBUTING.md) before proposing changes.
+4. Review the [security policy](../../SECURITY.md) before sharing logs, configurations, or examples.
 
 ## Apply the approach
 
@@ -28,8 +28,8 @@ Start with one bounded engineering task. Define its constraints and expected res
 
 AI output should be treated as a draft. Engineers remain responsible for architecture, correctness, security, licensing, accessibility, performance, and operational impact.
 
-## Current milestone
+## Current foundation
 
-Milestone 1 establishes the repository foundation and contribution standards. Copilot instructions, agents, prompts, skills, executable validation scripts, and application examples are intentionally reserved for later milestones.
+The foundation release establishes repository documentation and contribution standards. Copilot instructions are available; agents, prompts, skills, executable validation scripts, and application examples remain planned for later release phases.
 
 This toolkit is a community project and is not affiliated with or endorsed by Sitecore, GitHub, Microsoft, or OpenAI.

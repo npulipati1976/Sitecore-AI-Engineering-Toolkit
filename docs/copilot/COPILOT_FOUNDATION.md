@@ -1,12 +1,12 @@
 # GitHub Copilot Foundation
 
-Milestone 2 establishes durable repository context for GitHub Copilot in Visual Studio Code and Visual Studio. The instructions describe architectural constraints and review expectations; they do not replace engineering judgment, tests, or runtime validation.
+The Copilot Foundation release establishes durable repository context for GitHub Copilot in Visual Studio Code and Visual Studio. The instructions describe architectural constraints and review expectations; they do not replace engineering judgment, tests, or runtime validation.
 
 ## How repository instructions are used
 
-GitHub Copilot can use [repository-wide instructions](../.github/copilot-instructions.md) as context on supported surfaces. The instructions should influence suggestions, but they are not an enforcement mechanism. Developers and CI pipelines must still validate every result.
+GitHub Copilot can use [repository-wide instructions](../../.github/copilot-instructions.md) as context on supported surfaces. The instructions should influence suggestions, but they are not an enforcement mechanism. Developers and CI pipelines must still validate every result.
 
-Files under [`.github/instructions/`](../.github/instructions/) provide additional guidance on supported surfaces when a target path matches the file's `applyTo` pattern. A Razor change in Copilot Chat for Visual Studio or Visual Studio Code, for example, can receive the repository rules plus the Razor-specific rules.
+Files under [`.github/instructions/`](../../.github/instructions/) provide additional guidance on supported surfaces when a target path matches the file's `applyTo` pattern. A Razor change in Copilot Chat for Visual Studio or Visual Studio Code, for example, can receive the repository rules plus the Razor-specific rules.
 
 Support differs by environment and Copilot feature:
 
@@ -55,7 +55,7 @@ These concepts have separate responsibilities:
 | Tools | Concrete capabilities such as reading files, building projects, running tests, or inspecting diffs |
 | Loops | Iteration through context, change, validation evidence, and refinement |
 
-Milestone 2 creates instructions only. Skills and agents are planned for later milestones and must not be simulated by adding hidden workflows to instruction files.
+The Copilot Foundation release creates instructions only. Skills and agents are planned for later release phases and must not be simulated by adding hidden workflows to instruction files.
 
 ## Sitecore example
 
@@ -74,7 +74,7 @@ The instructions shape the work; build tools, tests, diff review, and human runt
 
 ## Related guidance
 
-- [Custom instructions](04-custom-instructions.md)
-- [Getting started](01-getting-started.md)
-- [Project roadmap](02-project-roadmap.md)
-- [Contribution guide](../CONTRIBUTING.md)
+- [Custom instructions](CUSTOM_INSTRUCTIONS.md)
+- [Getting started](../getting-started/README.md)
+- [Project roadmap](../overview/ROADMAP.md)
+- [Contribution guide](../../CONTRIBUTING.md)
