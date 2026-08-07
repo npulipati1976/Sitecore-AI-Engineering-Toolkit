@@ -44,6 +44,7 @@ Key resources:
 - [Why This Project](docs/overview/WHY_THIS_PROJECT.md)
 - [Toolkit Architecture](docs/overview/ARCHITECTURE.md)
 - [AI Engineering Glossary](docs/overview/AI_ENGINEERING_GLOSSARY.md)
+- [AI Engineering Specifications](docs/README.md#ai-engineering-specifications)
 - [Roadmap](docs/overview/ROADMAP.md)
 - [Getting Started](docs/getting-started/README.md)
 

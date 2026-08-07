@@ -38,6 +38,17 @@ Tool-specific file formats, capabilities, limitations, and setup belong in adapt
 
 Sitecore-specific practices provide the domain depth. They connect portable AI engineering methods to real architecture, content, authoring, deployment, and runtime concerns.
 
+## Governance specifications
+
+The following normative standards form the governance foundation for future AI Engineering workflows:
+
+- [Context Engineering Specification](../ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md)
+- [Skill Specification](../ai-engineering/SKILL_SPECIFICATION.md)
+- [Agent Specification](../ai-engineering/AGENT_SPECIFICATION.md)
+- [Validation Specification](../ai-engineering/VALIDATION_SPECIFICATION.md)
+
+Together they define the flow from task context through Agent decisions, Skill procedures, authorized Tools, evidence-based Validation, and Human Approval Gates. Repository evidence takes precedence over model assumptions, completion requires evidence, and humans remain accountable at high-impact boundaries.
+
 ## Architecture diagram
 
 ```mermaid

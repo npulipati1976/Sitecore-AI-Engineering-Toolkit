@@ -41,6 +41,7 @@ This roadmap is directional and is not tied to specific dates. Scope and orderin
 - Planning workflows
 - Stopping conditions
 - Escalation patterns
+- Normative Context Engineering, Skill, Agent, and Validation specifications
 
 ### v0.4 - Core Skills
 
