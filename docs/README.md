@@ -15,40 +15,49 @@ The Sitecore AI Engineering Toolkit is the engineering playbook for AI-assisted 
 
 - [Getting Started guide](getting-started/README.md)
 
+## AI Engineering Specifications
+
+- [Context Engineering Specification](ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md)
+- [Skill Specification](ai-engineering/SKILL_SPECIFICATION.md)
+- [Agent Specification](ai-engineering/AGENT_SPECIFICATION.md)
+- [Validation Specification](ai-engineering/VALIDATION_SPECIFICATION.md)
+
+These normative specifications govern future Skills, Agents, Validation assets, and AI Engineering workflows.
+
 ## AI Engineering
 
-- Loop Engineering — Planned
-- Context Engineering — Planned
+- Loop Engineering - Planned
+- Context Engineering - Specification defined; supporting guidance planned
 - [Instructions](copilot/CUSTOM_INSTRUCTIONS.md)
-- Skills — Planned
-- Agents — Planned
-- Validation — Planned
-- Governance — Planned
+- Skills - Specification defined; Skill artifacts planned
+- Agents - Specification defined; Agent artifacts planned
+- Validation - Specification defined; tooling planned
+- Governance - Planned
 
 ## Tooling
 
 - [GitHub Copilot](copilot/COPILOT_FOUNDATION.md)
-- Visual Studio Code — covered in the [Copilot Foundation](copilot/COPILOT_FOUNDATION.md)
-- Visual Studio — covered in the [Copilot Foundation](copilot/COPILOT_FOUNDATION.md)
-- Future tool adapters — Planned
+- Visual Studio Code - covered in the [Copilot Foundation](copilot/COPILOT_FOUNDATION.md)
+- Visual Studio - covered in the [Copilot Foundation](copilot/COPILOT_FOUNDATION.md)
+- Future tool adapters - Planned
 
 ## Sitecore
 
-- MVC — Planned
-- Helix — Planned
-- Serialization — Planned
-- Configuration — Planned
-- Headless — Planned
-- XM Cloud — Planned
+- MVC - Planned
+- Helix - Planned
+- Serialization - Planned
+- Configuration - Planned
+- Headless - Planned
+- XM Cloud - Planned
 
 ## Examples
 
 - [Reference implementation guidance](../examples/README.md)
-- End-to-end workflows — Planned
+- End-to-end workflows - Planned
 
 ## Releases
 
-- Release notes — Planned
+- Release notes - Planned
 - [Stability guidance](overview/ROADMAP.md#stability-model)
 
 Planned entries describe direction only and do not claim implementation or compatibility. See the [roadmap](overview/ROADMAP.md) for sequencing.
