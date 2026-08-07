@@ -36,7 +36,7 @@ Prefer the smallest module and layer that correctly owns the behavior. Treat cha
 - Use explicit, purpose-built view models. Do not expose broad Sitecore objects to views without a demonstrated repository convention.
 - Keep business logic, querying, and service resolution out of Razor views.
 - Use safe field access and handle missing items, fields, context, and optional content deliberately.
-- Do not hard-code item paths or IDs unless the repository standard explicitly requires it. Prefer generated constants, settings, query abstractions, or injected configuration already used by the solution.
+- Do not hard-code item, template, or field IDs; item paths; field names; database names; or site names unless an established repository constants or configuration pattern requires it. Reuse generated constants, settings, query abstractions, or injected configuration already used by the solution.
 - Prefer constructor dependency injection over service locator access.
 - Preserve Experience Editor behavior, including editable fields, rendering parameters, empty states, datasource validation, and author-friendly error handling.
 - Keep rendering definitions, controller names, actions, views, templates, fields, and models aligned.
@@ -61,17 +61,19 @@ Prefer the smallest module and layer that correctly owns the behavior. Treat cha
 
 Select checks according to the change and report automated and manual evidence separately.
 
-Automated checks should include, as applicable:
+Automated or static checks should include, when the repository provides the required commands, tests, or tooling:
 
 1. Build each affected project.
 2. Run relevant automated tests.
 3. Build the full solution where practical.
-4. Verify rendering, controller, action, and view alignment.
-5. Verify template, field, and model alignment.
+4. Run available tests or static review for rendering, controller, action, and view alignment.
+5. Run available tests or static review for template, field, and model alignment.
 6. Review serialization scopes and serialized item changes.
 7. Review the complete Git diff for unintended files, secrets, generated output, and boundary violations.
 
-Manual runtime checks should be listed separately and cover relevant page rendering, Experience Editor behavior, authoring states, role-specific behavior, publishing effects, and operational impact. Never claim a manual check was performed without evidence.
+Compilation and static review provide partial evidence only; they do not verify the Sitecore content tree, effective runtime configuration, dependency injection, presentation details, publishing behavior, or Experience Editor behavior.
+
+Manual runtime checks should be listed separately and cover relevant page rendering, datasource and field behavior, Experience Editor behavior, authoring states, role-specific behavior, publishing effects, and operational impact. Never claim a manual or automated check was performed without evidence.
 
 ## Escalation and safety
 

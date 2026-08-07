@@ -4,11 +4,23 @@ Milestone 2 establishes durable repository context for GitHub Copilot in Visual 
 
 ## How repository instructions are used
 
-GitHub Copilot can use [repository-wide instructions](../.github/copilot-instructions.md) as context when it generates chat responses or code changes in the repository. The instructions should influence suggestions consistently, but they are not an enforcement mechanism. Developers and CI pipelines must still validate every result.
+GitHub Copilot can use [repository-wide instructions](../.github/copilot-instructions.md) as context on supported surfaces. The instructions should influence suggestions, but they are not an enforcement mechanism. Developers and CI pipelines must still validate every result.
 
-Files under [`.github/instructions/`](../.github/instructions/) provide additional guidance when a target path matches the file's `applyTo` pattern. A Razor change, for example, receives the repository rules plus the Razor-specific rules.
+Files under [`.github/instructions/`](../.github/instructions/) provide additional guidance on supported surfaces when a target path matches the file's `applyTo` pattern. A Razor change in Copilot Chat for Visual Studio or Visual Studio Code, for example, can receive the repository rules plus the Razor-specific rules.
 
-Support for instruction files can vary by IDE version and Copilot feature. Keep both Visual Studio and Visual Studio Code current, confirm the relevant custom-instructions setting is enabled, and inspect generated results rather than assuming instructions were applied.
+Support differs by environment and Copilot feature:
+
+| Environment and feature | Repository-wide | Path-specific | Agent instructions |
+| --- | --- | --- | --- |
+| Visual Studio Code: Copilot Chat | Yes | Yes | Yes |
+| Visual Studio Code: Copilot code review | Yes | No | No |
+| Visual Studio: Copilot Chat | Yes | Yes | No |
+| Visual Studio: Copilot code review | Yes | No | No |
+| GitHub.com: Copilot Chat | Yes | No | No |
+| GitHub.com: Copilot cloud agent | Yes | Yes | Yes |
+| GitHub.com: Copilot code review | Yes | Yes | Yes |
+
+This matrix reflects GitHub's current [custom-instructions support reference](https://docs.github.com/en/copilot/reference/custom-instructions-support) and can change. Keep the IDE and Copilot extension current, confirm relevant settings are enabled, and inspect response references or generated results rather than assuming instructions were applied. Visual Studio supports repository-wide and path-specific instructions for Copilot Chat, but it does not support every agent customization available to Visual Studio Code or GitHub.com agents.
 
 ## Repository-wide content
 
@@ -53,7 +65,7 @@ A responsible loop would:
 
 1. Inspect the existing Feature module, conventions, templates, and rendering definitions.
 2. Define the controller, service contract, explicit view model, view, and structural items.
-3. Generate a bounded change without creating a dependency on another Feature module.
+3. Generate a bounded change without adding an unrelated Feature dependency; preserve reviewed existing conventions and escalate a new cross-feature contract.
 4. Build the affected project and run relevant tests.
 5. Verify controller, action, view, template, field, rendering, and serialized item alignment.
 6. Review the Git diff and list separate manual page and Experience Editor checks.
