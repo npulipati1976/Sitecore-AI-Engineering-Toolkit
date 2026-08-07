@@ -41,7 +41,14 @@ This roadmap is directional and is not tied to specific dates. Scope and orderin
 - End-to-end Sitecore MVC component workflow
 - Evidence-based Validation and Human Approval Gates
 
-Version 0.3 remains under maintainer review until every listed asset passes its governing specification and repository quality checks.
+### v0.3.1 - Repository Polish
+
+- Polished repository entry points and navigation
+- Start Here onboarding guide
+- Curated documentation landing page
+- v0.3.1 release notes and restrained repository badges
+
+Version 0.3.1 improves discovery and usability without adding Skills, Agents, specifications, or architecture concepts.
 
 ### v0.4 - Loop Engineering
 
