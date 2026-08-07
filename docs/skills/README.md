@@ -1,0 +1,23 @@
+# Skills
+
+A Skill is a reusable engineering procedure that teaches an AI agent how to perform a specific task consistently. Every Skill in this library follows the [Skill Specification](../ai-engineering/SKILL_SPECIFICATION.md) and requires repository evidence, explicit Validation, and Human Approval Gates at high-impact boundaries.
+
+```text
+Instructions -> define ongoing rules
+Skills       -> define reusable procedures
+Agents       -> select and orchestrate Skills
+Validation   -> provides evidence of completion
+```
+
+## Version 0.3 Skills
+
+| Skill | Domain | Purpose | Typical authority | Typical Validation |
+| --- | --- | --- | --- | --- |
+| [Create Sitecore MVC Component](../../.github/skills/create-sitecore-mvc-component/SKILL.md) | Sitecore MVC | Create a complete, repository-aligned MVC component | Level 1-2 | V1-V7; V8 when required |
+| [Create Sitecore Configuration Patch](../../.github/skills/create-sitecore-configuration-patch/SKILL.md) | Configuration | Create the smallest safe include patch | Level 1-2 | V1, V2, V4-V8 as applicable |
+| [Review Helix Dependencies](../../.github/skills/review-helix-dependencies/SKILL.md) | Architecture | Identify Helix ownership and dependency violations | Level 0 | V4 and V7 |
+| [Validate Sitecore Serialization](../../.github/skills/validate-sitecore-serialization/SKILL.md) | Serialization | Review serialized items, scopes, ownership, and safety | Level 0 | V1, V4-V8 as applicable |
+| [Prepare Pull Request](../../.github/skills/prepare-pull-request/SKILL.md) | Delivery | Prepare an evidence-based pull request package | Level 0; Level 3 only when separately authorized | V7 and V8 |
+| [Architecture Impact Assessment](../../.github/skills/architecture-impact-assessment/SKILL.md) | Architecture | Assess impact and ownership before implementation | Level 0 | V4-V8 as applicable |
+
+Authority is granted by the invoking Agent or human workflow, not by the Skill itself. A listed typical authority is not permission to execute an operation.

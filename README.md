@@ -59,7 +59,14 @@ Key resources:
 
 ## Project status
 
-The repository provides its foundation, governance, documentation architecture, and initial GitHub Copilot Instructions. Context Engineering, Loop Engineering, Skills, Agents, Engineering Templates, validation tooling, and reference implementations are phased roadmap capabilities.
+Version 0.3 adds six governed Skills, two read-only Sitecore Agents, and an end-to-end MVC workflow on top of the repository's specifications and Copilot Instructions. Validation tooling and broader reference implementations remain phased roadmap capabilities.
+
+## What's Available
+
+- [Six Sitecore engineering Skills](docs/skills/README.md)
+- [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md)
+- [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
+- [End-to-End MVC Component Workflow](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
 
 ## Contributing
 

@@ -32,31 +32,28 @@ This roadmap is directional and is not tied to specific dates. Scope and orderin
 - Visual Studio Code and Visual Studio guidance
 - Initial tool-adapter boundaries and compatibility documentation
 
-### v0.3 - Loop and Context Engineering
+### v0.3 - Core Skills and Agents
 
-- AI Engineering Lifecycle
-- Context Engineering model
-- Loop Engineering model
+- Normative Context Engineering, Skill, Agent, and Validation specifications
+- Six bounded Sitecore engineering Skills
+- Level 0 Sitecore Planner Agent
+- Level 0 Sitecore Architecture Reviewer Agent
+- End-to-end Sitecore MVC component workflow
+- Evidence-based Validation and Human Approval Gates
+
+Version 0.3 remains under maintainer review until every listed asset passes its governing specification and repository quality checks.
+
+### v0.4 - Loop Engineering
+
+- AI Engineering Lifecycle application guidance
+- Context and Engineering Loop examples
 - Verification loops
 - Planning workflows
 - Stopping conditions
 - Escalation patterns
-- Normative Context Engineering, Skill, Agent, and Validation specifications
-
-### v0.4 - Core Skills
-
-- Sitecore MVC component Skill
-- Sitecore template Skill
-- Configuration patch Skill
-- Serialization review Skill
-- Helix review Skill
-- Release preparation Skill
-- Supporting Engineering Templates where a Skill is not required
 
 ### v0.5 - Agent Workflows
 
-- Planner Agent
-- Sitecore Architecture Reviewer
 - Security Reviewer
 - Performance Reviewer
 - Implementation-review handoffs
