@@ -1,0 +1,81 @@
+name: Bug report
+description: Report a reproducible problem in the toolkit
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the Sitecore AI Engineering Toolkit. Do not include credentials, client data, proprietary code, or other sensitive information.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched existing issues for a duplicate.
+          required: true
+        - label: I removed credentials, client data, and proprietary code.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Documentation
+        - Examples
+        - Validation scripts
+        - Workflow guidance
+        - Repository templates
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem summary
+      description: Describe what went wrong and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reproducible sequence.
+      placeholder: |
+        1. Configure ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: sitecore
+    attributes:
+      label: Sitecore version and topology
+      description: For example, Sitecore XP 10.3 in an XP0 development topology. Enter "Not applicable" when unrelated.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant operating system, IDE, PowerShell, .NET Framework, serialization tooling, and browser versions.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or additional context
+      description: Paste sanitized excerpts or attach screenshots. Never include secrets or client data.

@@ -1,0 +1,36 @@
+# Visual Studio and .NET build output
+.vs/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+
+# Visual Studio Code workspace state
+.vscode/
+
+# NuGet packages and artifacts
+packages/
+*.nupkg
+*.snupkg
+
+# Sitecore runtime and deployment artifacts
+App_Data/
+temp/
+*.package.zip
+
+# Logs, coverage, and local reports
+*.log
+coverage/
+artifacts/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+*.pfx
+*.key

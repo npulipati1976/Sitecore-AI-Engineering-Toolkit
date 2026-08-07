@@ -1,0 +1,74 @@
+name: Feature request
+description: Propose an improvement or new toolkit capability
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the engineering problem first so the proposal can be evaluated independently of a particular tool or vendor.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched existing issues and the roadmap for a similar proposal.
+          required: true
+        - label: This proposal contains no proprietary client or employer material.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Who has this problem, and what outcome is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed capability
+      description: Explain the desired behavior without requiring a specific implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Sitecore use case
+      description: Include relevant Sitecore versions, roles, workflows, and architecture constraints.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary area
+      options:
+        - AI-assisted engineering guidance
+        - GitHub Copilot workflow
+        - Agent workflow
+        - Prompt or skill pattern
+        - Loop engineering and validation
+        - Sitecore or Helix example
+        - PowerShell automation
+        - Azure DevOps workflow
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Suggested acceptance criteria
+      description: List observable outcomes that would make the feature complete.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe current workarounds or other approaches.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and dependencies
+      description: Note security, licensing, compatibility, vendor, or maintenance considerations.
