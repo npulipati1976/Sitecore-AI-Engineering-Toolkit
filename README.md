@@ -1,6 +1,8 @@
 # Sitecore AI Engineering Toolkit
 
-An open-source, community-maintained toolkit for applying AI-assisted engineering, GitHub Copilot, agent workflows, reusable skills and prompts, loop engineering, and validation practices to Sitecore development and architecture.
+**Engineering AI-first Sitecore solutions.**
+
+An open-source, community-maintained toolkit for practical, responsible AI-assisted engineering across Sitecore development and architecture.
 
 ## The problem
 
@@ -53,18 +55,25 @@ The project remains vendor-neutral where practical while documenting concrete su
 - Sitecore MVC, Helix, and serialization examples; and
 - local and Azure DevOps-friendly quality workflows.
 
-See the [project roadmap](docs/02-project-roadmap.md) for milestone boundaries. Copilot instructions, agents, prompts, skills, executable scripts, and application code are intentionally excluded from Milestone 1.
+See the [project roadmap](docs/overview/ROADMAP.md) for phased capability planning and stability expectations.
+
+## Documentation
+
+- [Project Vision](docs/overview/PROJECT_VISION.md)
+- [Brand Guidelines](docs/overview/BRAND_GUIDELINES.md)
+- [Roadmap](docs/overview/ROADMAP.md)
+- [Toolkit Architecture](docs/overview/ARCHITECTURE.md)
+- [Getting Started](docs/getting-started/README.md)
+- [Copilot Foundation](docs/copilot/COPILOT_FOUNDATION.md)
+- [Custom Instructions](docs/copilot/CUSTOM_INSTRUCTIONS.md)
 
 ## Getting started
 
-1. Read the [getting-started guide](docs/01-getting-started.md).
-2. Review the [roadmap](docs/02-project-roadmap.md).
-3. Select a bounded practice or future example relevant to your Sitecore environment.
-4. Read the [contribution guide](CONTRIBUTING.md) before proposing a change.
+Read the [getting-started guide](docs/getting-started/README.md), then select a bounded practice relevant to your Sitecore environment. Review [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change.
 
 ## Project status
 
-Milestone 1 establishes repository documentation, governance, templates, and quality expectations. The toolkit is in an early foundation stage and does not yet provide executable validation scripts, application examples, Copilot instructions, agents, prompts, or skills.
+The repository provides its foundation, governance, documentation architecture, and initial Copilot instructions. Skills, agents, prompts, executable validation scripts, and application examples remain planned capabilities.
 
 ## Contributing
 
@@ -78,4 +87,4 @@ This is an independent community project. It is not affiliated with or endorsed 
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Niranjan Pulipati.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 VedanX Solutions LLC.

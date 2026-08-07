@@ -1,10 +1,10 @@
 # Path-Specific Custom Instructions
 
-Path-specific instructions add focused rules when GitHub Copilot works with matching files. They complement the [repository-wide instructions](../.github/copilot-instructions.md) and keep specialized guidance out of the global context.
+Path-specific instructions add focused rules when GitHub Copilot works with matching files. They complement the [repository-wide instructions](../../.github/copilot-instructions.md) and keep specialized guidance out of the global context.
 
 ## Instruction format
 
-Each file in [`.github/instructions/`](../.github/instructions/) uses Markdown with YAML front matter:
+Each file in [`.github/instructions/`](../../.github/instructions/) uses Markdown with YAML front matter:
 
 ```markdown
 ---
@@ -77,4 +77,4 @@ Remove obsolete guidance rather than layering exceptions indefinitely. Changes t
 
 Custom instructions provide context; they are not future skills or agents. They do not execute tools, grant operational approval, or prove that a build, test, serialization operation, publish, or index rebuild succeeded.
 
-See the [Copilot foundation](03-copilot-foundation.md) for the broader model and the [contribution guide](../CONTRIBUTING.md) for repository quality expectations.
+See the [Copilot foundation](COPILOT_FOUNDATION.md) for the broader model and the [contribution guide](../../CONTRIBUTING.md) for repository quality expectations.
