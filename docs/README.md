@@ -29,8 +29,9 @@ These normative specifications govern future Skills, Agents, Validation assets, 
 - Loop Engineering - Planned
 - Context Engineering - Specification defined; supporting guidance planned
 - [Instructions](copilot/CUSTOM_INSTRUCTIONS.md)
-- Skills - Specification defined; Skill artifacts planned
-- Agents - Specification defined; Agent artifacts planned
+- [Skills](skills/README.md)
+- [Planner Agent](../.github/agents/sitecore-planner.agent.md)
+- [Sitecore Architecture Reviewer Agent](../.github/agents/sitecore-architecture-reviewer.agent.md)
 - Validation - Specification defined; tooling planned
 - Governance - Planned
 
@@ -53,7 +54,7 @@ These normative specifications govern future Skills, Agents, Validation assets, 
 ## Examples
 
 - [Reference implementation guidance](../examples/README.md)
-- End-to-end workflows - Planned
+- [End-to-End Sitecore MVC Component Workflow](examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
 
 ## Releases
 
