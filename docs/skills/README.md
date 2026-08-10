@@ -58,3 +58,10 @@ Authority is granted by the invoking Agent or human workflow, not by the Skill i
 | [Create Sitecore Search Component](../../.github/skills/create-sitecore-search-component/SKILL.md) | Search | Implement a search-driven rendering | Level 1-2 |
 | [Review Solr Configuration](../../.github/skills/review-solr-configuration/SKILL.md) | Search | Read-only Solr configuration review | Level 0 |
 | [Validate Search Index Configuration](../../.github/skills/validate-search-index-configuration/SKILL.md) | Search | Validate index configuration | Level 0 or Level 2 |
+## Version 0.4 Sprint 5 — Testing Skills
+
+| Skill | Domain | Purpose | Typical authority |
+| --- | --- | --- | --- |
+| [Create MVC Unit Tests](../../.github/skills/create-mvc-unit-tests/SKILL.md) | Testing | Create behavior-focused MVC unit tests | Level 1-2 |
+| [Review Test Coverage](../../.github/skills/review-test-coverage/SKILL.md) | Testing | Review test and manual-evidence gaps | Level 0 |
+| [Validate Regression Impact](../../.github/skills/validate-regression-impact/SKILL.md) | Validation | Assess cross-domain regression risk | Level 0 or Level 2 |
