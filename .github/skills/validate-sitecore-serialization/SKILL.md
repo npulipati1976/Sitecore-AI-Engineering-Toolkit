@@ -52,6 +52,10 @@ Follow the [Context Engineering Specification](../../../docs/ai-engineering/CONT
 8. Classify each applicable Validation check and record evidence.
 9. State any bounded manual or shared-environment action requiring approval; do not execute it implicitly.
 
+## Related Narrower Skills
+
+Use [Review Sitecore Serialization](../review-sitecore-serialization/SKILL.md) for severity-ranked review, [Compare Sitecore Serialization](../compare-sitecore-serialization/SKILL.md) for state comparison, [Detect Sitecore Serialization Issues](../detect-serialization-issues/SKILL.md) for diagnosis, and [Validate Sitecore Serialized Changes](../validate-serialized-changes/SKILL.md) for a bounded readiness result.
+
 ## Constraints
 
 - No unrestricted serialization pull.

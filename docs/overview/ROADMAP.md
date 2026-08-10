@@ -68,7 +68,16 @@ Sprint 1 implements only the MVC engineering scope.
 - Read-only template design review Skill
 - Datasource structure and template usage validation Skills
 
-Sprint 2 implements only the Templates and Content Structure scope. Version 0.4 remains in progress.
+Sprint 2 implements only the Templates and Content Structure scope.
+
+#### Sprint 3 - Serialization Engineering
+
+- Serialization engineering landing page, architecture guidance, and patterns
+- Feature-module serialization Skill
+- Read-only review, comparison, and issue-detection Skills
+- Bounded serialized-change validation Skill
+
+Sprint 3 implements only the Serialization Engineering scope. Version 0.4 remains in progress.
 
 #### Planned v0.4 work
 

@@ -64,7 +64,13 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [Template Architecture](sitecore/templates/TEMPLATE_ARCHITECTURE.md) — ownership, fields, inheritance, datasources, serialization, and compatibility
 - [Template Patterns](sitecore/templates/TEMPLATE_PATTERNS.md) — semantic modeling, authoring, evolution, and anti-patterns
 
-Helix, serialization, configuration, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
+### Serialization Engineering
+
+- [Sitecore Content Serialization](sitecore/serialization/README.md) — scope, principles, Skills, and workflow
+- [Serialization Architecture](sitecore/serialization/SERIALIZATION_ARCHITECTURE.md) — ownership, identity, environments, deployment, and code alignment
+- [Serialization Patterns](sitecore/serialization/SERIALIZATION_PATTERNS.md) — narrow scope, stable identity, traceability, and anti-patterns
+
+Helix, configuration, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
 
 ## Validation
 
