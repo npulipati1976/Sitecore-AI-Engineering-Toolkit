@@ -44,10 +44,14 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 
 - [Sitecore Planner Agent](../.github/agents/sitecore-planner.agent.md) — **Decision Authority Level 0**; discovers context and produces an implementation and Validation plan
 - [Sitecore Architecture Reviewer Agent](../.github/agents/sitecore-architecture-reviewer.agent.md) — **Decision Authority Level 0**; independently reviews changes without modifying them
+- [Sitecore Implementation Agent](../.github/agents/sitecore-implementation.agent.md) — **Decision Authority Level 2**; executes approved local engineering work
+- [Sitecore Validation Agent](../.github/agents/sitecore-validation.agent.md) — **Decision Authority Level 2**; coordinates authorized local Validation without changing implementation
 
 ## Examples
 
 - [End-to-End Sitecore MVC Component Workflow](examples/SITECORE_MVC_COMPONENT_WORKFLOW.md) — demonstrates the complete toolkit workflow without a sample application
+- [Feature Development Workflow](examples/FEATURE_DEVELOPMENT_WORKFLOW.md)
+- [Bug Fix Workflow](examples/BUG_FIX_WORKFLOW.md)
 - [Reference implementation guidance](../examples/README.md) — standards for future examples
 
 ## Sitecore Engineering
@@ -82,6 +86,11 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [Search Architecture](sitecore/search/SEARCH_ARCHITECTURE.md)
 - [Search Patterns](sitecore/search/SEARCH_PATTERNS.md)
 
+### Testing
+
+- [Sitecore MVC Testing](sitecore/testing/README.md)
+- [Testing Patterns](sitecore/testing/TESTING_PATTERNS.md)
+
 Helix, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
 
 ## Validation
@@ -90,6 +99,7 @@ Use the [Validation Specification](ai-engineering/VALIDATION_SPECIFICATION.md) t
 
 ## Releases
 
+- [Version 0.4 — Sitecore Engineering Library](releases/v0.4.0.md)
 - [v0.3.1 — Repository Polish](releases/v0.3.1.md)
 - [Stability guidance](overview/ROADMAP.md#stability-model)
 

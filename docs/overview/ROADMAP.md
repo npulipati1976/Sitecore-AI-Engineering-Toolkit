@@ -86,23 +86,20 @@ Sprint 3 implements only the Serialization Engineering scope.
 - Configuration and search-index validation Skills
 - Search-component implementation and Solr review Skills
 
-Sprint 4 implements only Configuration and Search platform engineering. Version 0.4 remains in progress.
+Sprint 4 implements only Configuration and Search platform engineering.
 
-#### Planned v0.4 work
+#### Sprint 5 - AI Engineering Integration
 
-- AI Engineering Lifecycle application guidance
-- Context and Engineering Loop examples
-- Verification loops
-- Planning workflows
-- Stopping conditions
-- Escalation patterns
+- Level 2 Implementation and Validation Agents
+- MVC testing guidance and three Testing Skills
+- Feature-development and bug-fix workflows
+- Integrated navigation and Version 0.4 release notes
 
-### v0.5 - Agent Workflows
+Version 0.4 is complete as the Sitecore Engineering Library milestone. Capabilities remain subject to the stability model and repository-specific Validation.
 
-- Security Reviewer
-- Performance Reviewer
-- Implementation-review handoffs
-- Human approval gates and Agent governance
+### v0.5 - Future Work
+
+Scope will be driven by evidence from applying Version 0.4 to real Sitecore engineering work. No fixed capability set is committed yet.
 
 ### v0.6 - Validation
 
