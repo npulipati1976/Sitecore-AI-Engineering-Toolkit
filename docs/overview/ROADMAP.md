@@ -77,7 +77,16 @@ Sprint 2 implements only the Templates and Content Structure scope.
 - Read-only review, comparison, and issue-detection Skills
 - Bounded serialized-change validation Skill
 
-Sprint 3 implements only the Serialization Engineering scope. Version 0.4 remains in progress.
+Sprint 3 implements only the Serialization Engineering scope.
+
+#### Sprint 4 - Platform Engineering (Configuration + Search)
+
+- Configuration and Search engineering documentation libraries
+- Configuration patch and role review Skills
+- Configuration and search-index validation Skills
+- Search-component implementation and Solr review Skills
+
+Sprint 4 implements only Configuration and Search platform engineering. Version 0.4 remains in progress.
 
 #### Planned v0.4 work
 

@@ -48,3 +48,13 @@ Authority is granted by the invoking Agent or human workflow, not by the Skill i
 | [Compare Sitecore Serialization](../../.github/skills/compare-sitecore-serialization/SKILL.md) | Serialization | Classify structural differences between states | Level 0 | V5 and V7 |
 | [Detect Sitecore Serialization Issues](../../.github/skills/detect-serialization-issues/SKILL.md) | Serialization | Detect evidence-supported structural problems | Level 0 | V1, V5, and V7 |
 | [Validate Sitecore Serialized Changes](../../.github/skills/validate-serialized-changes/SKILL.md) | Serialization | Produce a bounded readiness result | Level 0 or Level 2 | V1, V4-V8 as applicable |
+## Version 0.4 Sprint 4 — Platform Engineering Skills
+
+| Skill | Domain | Purpose | Typical authority |
+| --- | --- | --- | --- |
+| [Review Sitecore Configuration Patch](../../.github/skills/review-sitecore-configuration-patch/SKILL.md) | Configuration | Read-only patch review | Level 0 |
+| [Validate Sitecore Configuration](../../.github/skills/validate-sitecore-configuration/SKILL.md) | Configuration | Validate configuration readiness | Level 0 or Level 2 |
+| [Review Sitecore Role Configuration](../../.github/skills/review-sitecore-role-configuration/SKILL.md) | Configuration | Review topology applicability | Level 0 |
+| [Create Sitecore Search Component](../../.github/skills/create-sitecore-search-component/SKILL.md) | Search | Implement a search-driven rendering | Level 1-2 |
+| [Review Solr Configuration](../../.github/skills/review-solr-configuration/SKILL.md) | Search | Read-only Solr configuration review | Level 0 |
+| [Validate Search Index Configuration](../../.github/skills/validate-search-index-configuration/SKILL.md) | Search | Validate index configuration | Level 0 or Level 2 |
