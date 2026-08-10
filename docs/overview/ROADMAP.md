@@ -52,6 +52,17 @@ Version 0.3.1 improves discovery and usability without adding Skills, Agents, sp
 
 ### v0.4 - Loop Engineering
 
+#### Sprint 1 - MVC Engineering
+
+- MVC engineering landing page, architecture guidance, and implementation patterns
+- Controller Rendering, View Rendering, and View Model Skills
+- Read-only MVC component review Skill
+- Regression-focused MVC component refactoring Skill
+
+Sprint 1 implements only the MVC engineering scope. Version 0.4 remains in progress.
+
+#### Planned v0.4 work
+
 - AI Engineering Lifecycle application guidance
 - Context and Engineering Loop examples
 - Verification loops

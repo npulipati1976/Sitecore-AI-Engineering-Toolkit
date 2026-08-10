@@ -62,6 +62,10 @@ Do not begin implementation until this evidence is sufficient.
 11. Add focused tests where the repository supports them.
 12. Validate the complete rendering, code, item, configuration, serialization, and runtime relationship.
 
+## Related Narrower Skills
+
+Delegate focused work to [Create Sitecore Controller Rendering](../create-controller-rendering/SKILL.md), [Create Sitecore View Rendering](../create-view-rendering/SKILL.md), or [Create Sitecore MVC View Model](../create-view-model/SKILL.md) when the broader component lifecycle is not required.
+
 ## Constraints
 
 - Keep business logic out of Razor.

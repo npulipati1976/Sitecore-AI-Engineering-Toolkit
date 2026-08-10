@@ -21,3 +21,12 @@ Validation   -> provides evidence of completion
 | [Architecture Impact Assessment](../../.github/skills/architecture-impact-assessment/SKILL.md) | Architecture | Assess impact and ownership before implementation | Level 0 | V4-V8 as applicable |
 
 Authority is granted by the invoking Agent or human workflow, not by the Skill itself. A listed typical authority is not permission to execute an operation.
+## Version 0.4 Sprint 1 — MVC Engineering Skills
+
+| Skill | Domain | Purpose | Typical authority | Typical Validation |
+| --- | --- | --- | --- | --- |
+| [Create Sitecore Controller Rendering](../../.github/skills/create-controller-rendering/SKILL.md) | Sitecore MVC | Create a controller-based rendering with end-to-end alignment | Level 1-2 | V1-V7; V8 when required |
+| [Create Sitecore View Rendering](../../.github/skills/create-view-rendering/SKILL.md) | Sitecore MVC | Create a justified view-only rendering | Level 1-2 | V1-V7; V8 when required |
+| [Create Sitecore MVC View Model](../../.github/skills/create-view-model/SKILL.md) | Sitecore MVC | Create a bounded presentation contract | Level 1-2 | V1-V7 as applicable |
+| [Review Sitecore MVC Component](../../.github/skills/review-mvc-component/SKILL.md) | Sitecore MVC | Perform a read-only, severity-ranked component review | Level 0 | V4-V7 as applicable |
+| [Refactor Sitecore MVC Component](../../.github/skills/refactor-mvc-component/SKILL.md) | Sitecore MVC | Improve a component while preserving behavior | Level 1-2 | V1-V8 as applicable |
