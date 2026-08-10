@@ -52,7 +52,13 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 
 ## Sitecore Engineering
 
-**Planned.** Future topics may include MVC, Helix, serialization, configuration, Headless, and XM Cloud. Planned entries describe direction only and do not imply implemented support.
+### MVC Engineering
+
+- [Sitecore MVC Engineering](sitecore/mvc/README.md) — scope, principles, assets, and recommended workflow
+- [MVC Architecture](sitecore/mvc/MVC_ARCHITECTURE.md) — ownership, rendering types, responsibilities, items, authoring, and caching
+- [MVC Patterns](sitecore/mvc/MVC_PATTERNS.md) — reusable implementation patterns and anti-patterns
+
+Helix, serialization, configuration, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
 
 ## Validation
 
