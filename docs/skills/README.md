@@ -30,3 +30,12 @@ Authority is granted by the invoking Agent or human workflow, not by the Skill i
 | [Create Sitecore MVC View Model](../../.github/skills/create-view-model/SKILL.md) | Sitecore MVC | Create a bounded presentation contract | Level 1-2 | V1-V7 as applicable |
 | [Review Sitecore MVC Component](../../.github/skills/review-mvc-component/SKILL.md) | Sitecore MVC | Perform a read-only, severity-ranked component review | Level 0 | V4-V7 as applicable |
 | [Refactor Sitecore MVC Component](../../.github/skills/refactor-mvc-component/SKILL.md) | Sitecore MVC | Improve a component while preserving behavior | Level 1-2 | V1-V8 as applicable |
+## Version 0.4 Sprint 2 — Templates & Content Structure Skills
+
+| Skill | Domain | Purpose | Typical authority | Typical Validation |
+| --- | --- | --- | --- | --- |
+| [Create Sitecore Template](../../.github/skills/create-sitecore-template/SKILL.md) | Templates | Create a semantic, repository-aligned Data Template | Level 1-2 | V1, V4-V8 as applicable |
+| [Extend Sitecore Template](../../.github/skills/extend-sitecore-template/SKILL.md) | Templates | Safely evolve an existing template contract | Level 1-2 | V1-V8 as applicable |
+| [Review Sitecore Template Design](../../.github/skills/review-sitecore-template-design/SKILL.md) | Templates | Perform a read-only, severity-ranked design review | Level 0 | V4, V5, and V7 |
+| [Create Sitecore Datasource Structure](../../.github/skills/create-datasource-structure/SKILL.md) | Datasources | Design template and location around ownership and authoring | Level 1-2 | V1, V4-V8 as applicable |
+| [Validate Sitecore Template Usage](../../.github/skills/validate-template-usage/SKILL.md) | Templates | Validate template-to-content-and-code alignment | Level 0 or Level 2 | V1-V8 as applicable |

@@ -66,6 +66,10 @@ Do not begin implementation until this evidence is sufficient.
 
 Delegate focused work to [Create Sitecore Controller Rendering](../create-controller-rendering/SKILL.md), [Create Sitecore View Rendering](../create-view-rendering/SKILL.md), or [Create Sitecore MVC View Model](../create-view-model/SKILL.md) when the broader component lifecycle is not required.
 
+## Related Template Skills
+
+Use [Create Sitecore Template](../create-sitecore-template/SKILL.md) for a new content contract, [Create Sitecore Datasource Structure](../create-datasource-structure/SKILL.md) for datasource ownership and location, and [Validate Sitecore Template Usage](../validate-template-usage/SKILL.md) for template-to-consumer alignment.
+
 ## Constraints
 
 - Keep business logic out of Razor.

@@ -59,7 +59,16 @@ Version 0.3.1 improves discovery and usability without adding Skills, Agents, sp
 - Read-only MVC component review Skill
 - Regression-focused MVC component refactoring Skill
 
-Sprint 1 implements only the MVC engineering scope. Version 0.4 remains in progress.
+Sprint 1 implements only the MVC engineering scope.
+
+#### Sprint 2 - Templates & Content Structure
+
+- Template engineering landing page, architecture guidance, and patterns
+- Template creation and safe extension Skills
+- Read-only template design review Skill
+- Datasource structure and template usage validation Skills
+
+Sprint 2 implements only the Templates and Content Structure scope. Version 0.4 remains in progress.
 
 #### Planned v0.4 work
 

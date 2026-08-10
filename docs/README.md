@@ -58,6 +58,12 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [MVC Architecture](sitecore/mvc/MVC_ARCHITECTURE.md) — ownership, rendering types, responsibilities, items, authoring, and caching
 - [MVC Patterns](sitecore/mvc/MVC_PATTERNS.md) — reusable implementation patterns and anti-patterns
 
+### Templates & Content Structure
+
+- [Sitecore Templates & Content Structure](sitecore/templates/README.md) — scope, principles, Skills, and workflow
+- [Template Architecture](sitecore/templates/TEMPLATE_ARCHITECTURE.md) — ownership, fields, inheritance, datasources, serialization, and compatibility
+- [Template Patterns](sitecore/templates/TEMPLATE_PATTERNS.md) — semantic modeling, authoring, evolution, and anti-patterns
+
 Helix, serialization, configuration, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
 
 ## Validation
