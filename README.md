@@ -5,7 +5,7 @@
 The Sitecore AI Engineering Toolkit is an open-source engineering framework for AI-assisted Sitecore development. It combines Context Engineering, reusable Skills, Agent workflows, Validation practices, architecture guidance, and human governance to help teams use AI with greater consistency and engineering discipline.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release: v0.3.1](https://img.shields.io/badge/Release-v0.3.1-2f6f9f.svg)](docs/releases/v0.3.1.md)
+[![Release: v0.4.0](https://img.shields.io/badge/Release-v0.4.0-2f6f9f.svg)](docs/releases/v0.4.0.md)
 ![Project status: Active Development](https://img.shields.io/badge/Status-Active%20Development-orange.svg)
 ![Sitecore: XM/XP 10.x](https://img.shields.io/badge/Sitecore-XM%2FXP%2010.x-dc291e.svg)
 ![AI Engineering](https://img.shields.io/badge/AI-Engineering-6f42c1.svg)
@@ -42,10 +42,10 @@ See the [Toolkit Architecture](docs/overview/ARCHITECTURE.md) for the complete m
 
 - [Repository-wide Copilot Instructions](.github/copilot-instructions.md) and [path-specific Sitecore Instructions](.github/instructions/)
 - [Context Engineering](docs/ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md), [Skill](docs/ai-engineering/SKILL_SPECIFICATION.md), [Agent](docs/ai-engineering/AGENT_SPECIFICATION.md), and [Validation](docs/ai-engineering/VALIDATION_SPECIFICATION.md) specifications
-- [Six core Sitecore Skills](docs/skills/README.md)
-- [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md)
-- [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
-- [End-to-End Sitecore MVC Workflow](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
+- [30 Sitecore engineering Skills](docs/skills/README.md)
+- [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md) and [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
+- [Sitecore Implementation Agent](.github/agents/sitecore-implementation.agent.md) and [Sitecore Validation Agent](.github/agents/sitecore-validation.agent.md)
+- [Feature Development](docs/examples/FEATURE_DEVELOPMENT_WORKFLOW.md), [Bug Fix](docs/examples/BUG_FIX_WORKFLOW.md), and [Sitecore MVC](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md) workflows
 
 ## Start Here
 
@@ -66,9 +66,9 @@ The [Documentation portal](docs/README.md) is the canonical index. It provides a
 
 ## Project Status
 
-Current release: **v0.3.1 — Repository Polish**
+Current release: **v0.4.0 — Sitecore Engineering Library**
 
-The toolkit is actively evolving. Core formats and interfaces may continue to improve before v1.0; see the [roadmap](docs/overview/ROADMAP.md) and [v0.3.1 release notes](docs/releases/v0.3.1.md).
+The toolkit is actively evolving. Core formats and interfaces may continue to improve before v1.0; see the [roadmap](docs/overview/ROADMAP.md) and [v0.4.0 release notes](docs/releases/v0.4.0.md).
 
 ## Contributing
 
