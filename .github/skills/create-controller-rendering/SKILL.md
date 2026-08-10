@@ -48,6 +48,10 @@ Follow the [Context Engineering Specification](../../../docs/ai-engineering/CONT
 13. Add meaningful tests supported by the repository.
 14. Validate controller, view, model, item, configuration, and runtime alignment.
 
+## Related Template Skills
+
+Delegate datasource template and location design to [Create Sitecore Datasource Structure](../create-datasource-structure/SKILL.md), and use [Validate Sitecore Template Usage](../validate-template-usage/SKILL.md) to verify structural alignment.
+
 ## Constraints
 
 - Keep controllers thin and business logic out of Razor.

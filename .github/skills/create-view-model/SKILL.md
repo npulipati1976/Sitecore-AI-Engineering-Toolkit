@@ -42,6 +42,10 @@ Follow the [Context Engineering Specification](../../../docs/ai-engineering/CONT
 7. Update controller or service mapping without adding unrelated behavior.
 8. Validate the consuming view and missing-data behavior.
 
+## Related Template Skills
+
+Use [Validate Sitecore Template Usage](../validate-template-usage/SKILL.md) when field, template, generated-constant, and consuming-model alignment must be reviewed.
+
 ## Constraints
 
 - Do not turn the View Model into a service or add business logic.

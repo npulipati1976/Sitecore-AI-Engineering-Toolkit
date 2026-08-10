@@ -42,6 +42,10 @@ Follow the [Context Engineering Specification](../../../docs/ai-engineering/CONT
 7. Add or update narrowly scoped serialization.
 8. Validate the view, model, rendering item, datasource, and runtime relationship.
 
+## Related Template Skills
+
+Delegate datasource template and location design to [Create Sitecore Datasource Structure](../create-datasource-structure/SKILL.md), and use [Validate Sitecore Template Usage](../validate-template-usage/SKILL.md) to verify structural alignment.
+
 ## Constraints
 
 - Do not hide orchestration, business logic, data access, or service location in Razor.
