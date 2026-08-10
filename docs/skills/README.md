@@ -39,3 +39,12 @@ Authority is granted by the invoking Agent or human workflow, not by the Skill i
 | [Review Sitecore Template Design](../../.github/skills/review-sitecore-template-design/SKILL.md) | Templates | Perform a read-only, severity-ranked design review | Level 0 | V4, V5, and V7 |
 | [Create Sitecore Datasource Structure](../../.github/skills/create-datasource-structure/SKILL.md) | Datasources | Design template and location around ownership and authoring | Level 1-2 | V1, V4-V8 as applicable |
 | [Validate Sitecore Template Usage](../../.github/skills/validate-template-usage/SKILL.md) | Templates | Validate template-to-content-and-code alignment | Level 0 or Level 2 | V1-V8 as applicable |
+## Version 0.4 Sprint 3 — Serialization Engineering Skills
+
+| Skill | Domain | Purpose | Typical authority | Typical Validation |
+| --- | --- | --- | --- | --- |
+| [Serialize Sitecore Feature Module](../../.github/skills/serialize-sitecore-feature-module/SKILL.md) | Serialization | Capture Feature-owned structural items narrowly | Level 1-2 | V1, V4-V8 as applicable |
+| [Review Sitecore Serialization](../../.github/skills/review-sitecore-serialization/SKILL.md) | Serialization | Perform a read-only, severity-ranked review | Level 0 | V1, V4-V8 as applicable |
+| [Compare Sitecore Serialization](../../.github/skills/compare-sitecore-serialization/SKILL.md) | Serialization | Classify structural differences between states | Level 0 | V5 and V7 |
+| [Detect Sitecore Serialization Issues](../../.github/skills/detect-serialization-issues/SKILL.md) | Serialization | Detect evidence-supported structural problems | Level 0 | V1, V5, and V7 |
+| [Validate Sitecore Serialized Changes](../../.github/skills/validate-serialized-changes/SKILL.md) | Serialization | Produce a bounded readiness result | Level 0 or Level 2 | V1, V4-V8 as applicable |
