@@ -70,7 +70,19 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [Serialization Architecture](sitecore/serialization/SERIALIZATION_ARCHITECTURE.md) — ownership, identity, environments, deployment, and code alignment
 - [Serialization Patterns](sitecore/serialization/SERIALIZATION_PATTERNS.md) — narrow scope, stable identity, traceability, and anti-patterns
 
-Helix, configuration, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
+### Configuration Engineering
+
+- [Sitecore Configuration Engineering](sitecore/configuration/README.md)
+- [Configuration Architecture](sitecore/configuration/CONFIGURATION_ARCHITECTURE.md)
+- [Configuration Patterns](sitecore/configuration/CONFIGURATION_PATTERNS.md)
+
+### Search Engineering
+
+- [Sitecore Search Engineering](sitecore/search/README.md)
+- [Search Architecture](sitecore/search/SEARCH_ARCHITECTURE.md)
+- [Search Patterns](sitecore/search/SEARCH_PATTERNS.md)
+
+Helix, Headless, and XM Cloud topic libraries remain **Planned**. Planned entries describe direction only and do not imply implemented support.
 
 ## Validation
 
