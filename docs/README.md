@@ -1,5 +1,12 @@
 # Documentation
 
+## Enterprise Engineering Workflows
+
+- [Feature Development](workflows/FEATURE_DEVELOPMENT.md)
+- [Bug Fix](workflows/BUG_FIX.md)
+- [Production Hotfix](workflows/PRODUCTION_HOTFIX.md)
+- [Release Readiness](workflows/RELEASE_READINESS.md)
+
 Use this portal to navigate the Sitecore AI Engineering Toolkit. The engineering foundations are tool-neutral where practical; the Copilot section documents the repository's current GitHub-specific customization.
 
 ## Start Here

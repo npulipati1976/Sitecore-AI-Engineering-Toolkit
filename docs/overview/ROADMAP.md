@@ -97,9 +97,16 @@ Sprint 4 implements only Configuration and Search platform engineering.
 
 Version 0.4 is complete as the Sitecore Engineering Library milestone. Capabilities remain subject to the stability model and repository-specific Validation.
 
-### v0.5 - Future Work
+### v0.5 - Enterprise Delivery Workflows
 
-Scope will be driven by evidence from applying Version 0.4 to real Sitecore engineering work. No fixed capability set is committed yet.
+#### Sprint 1 - Core Delivery Workflows
+
+- Feature Development workflow
+- Bug Fix / Defect Resolution workflow
+- Production Hotfix workflow with explicit human approval gates
+- Release Readiness workflow and evidence-based release decisions
+
+Sprint 1 composes existing toolkit assets into practical enterprise delivery workflows. Version 0.5 remains in progress; this sprint does not mark the release complete.
 
 ### v0.6 - Validation
 

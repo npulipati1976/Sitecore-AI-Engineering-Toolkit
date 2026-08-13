@@ -45,7 +45,7 @@ See the [Toolkit Architecture](docs/overview/ARCHITECTURE.md) for the complete m
 - [30 Sitecore engineering Skills](docs/skills/README.md)
 - [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md) and [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
 - [Sitecore Implementation Agent](.github/agents/sitecore-implementation.agent.md) and [Sitecore Validation Agent](.github/agents/sitecore-validation.agent.md)
-- [Feature Development](docs/examples/FEATURE_DEVELOPMENT_WORKFLOW.md), [Bug Fix](docs/examples/BUG_FIX_WORKFLOW.md), and [Sitecore MVC](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md) workflows
+- [Enterprise Engineering Workflows](docs/workflows/README.md) for feature development, bug fixes, production hotfixes, and release readiness, plus the [Sitecore MVC example](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
 
 ## Start Here
 
