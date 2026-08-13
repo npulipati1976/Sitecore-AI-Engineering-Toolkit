@@ -64,11 +64,11 @@ flowchart TD
     A["Define Performance Problem"] --> B["Establish Measured Baseline"]
     B --> C["Collect Evidence and Identify Bottleneck"]
     C --> D["Root Cause and Architecture Impact"]
-    D --> E["Planner: Targeted Optimization Plan"]
-    E --> F["Implementation Agent"]
-    F --> G["Validation Agent"]
+    D --> E["Sitecore Planner Agent: Targeted Optimization Plan"]
+    E --> F["Sitecore Implementation Agent"]
+    F --> G["Sitecore Validation Agent"]
     G --> H["Compare with Baseline"]
-    H --> I["Architecture Reviewer"]
+    H --> I["Sitecore Architecture Reviewer Agent"]
     I --> J{"Human Acceptance"}
     J -- Not accepted --> E
 ```

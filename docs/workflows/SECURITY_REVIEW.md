@@ -73,11 +73,11 @@ flowchart TD
     A["Define Scope and Discover Context"] --> B["Trust Boundaries and Data Flows"]
     B --> C["Implementation, Configuration, Access, Content, Integration Review"]
     C --> D["Classify Evidence-Based Findings"]
-    D --> E["Planner: Remediation Plan"]
+    D --> E["Sitecore Planner Agent: Remediation Plan"]
     E --> G1{"Human Approval Required?"}
-    G1 -- Approve --> F["Implementation Agent: Approved Local Remediation"]
+    G1 -- Approve --> F["Sitecore Implementation Agent: Approved Local Remediation"]
     G1 -- Specialist review --> S["Human Security Process"]
-    F --> V["Validation Agent"]
+    F --> V["Sitecore Validation Agent"]
     V --> R["Independent Review"]
     R --> G2{"Human Security Approval"}
 ```

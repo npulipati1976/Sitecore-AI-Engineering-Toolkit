@@ -58,12 +58,12 @@ The toolkit has no dedicated Sitecore platform-upgrade or vendor-compatibility S
 flowchart TD
     A["Define Upgrade Scope"] --> B["Current State and Target Requirements"]
     B --> C["Dependency and Architecture Assessment"]
-    C --> D["Planner: Upgrade Plan"]
+    C --> D["Sitecore Planner Agent: Upgrade Plan"]
     D --> G1{"Human Plan Approval"}
     G1 -- Revise --> D
-    G1 -- Approve --> E["Implementation Agent: Local Changes"]
-    E --> V["Validation Agent: Configuration, Serialization, Build, Tests, Regression"]
-    V --> R["Architecture Reviewer"]
+    G1 -- Approve --> E["Sitecore Implementation Agent: Local Changes"]
+    E --> V["Sitecore Validation Agent: Configuration, Serialization, Build, Tests, Regression"]
+    V --> R["Sitecore Architecture Reviewer Agent"]
     R --> H["Human-Controlled Environment Validation"]
     H --> G2{"Human Release Approval"}
 ```

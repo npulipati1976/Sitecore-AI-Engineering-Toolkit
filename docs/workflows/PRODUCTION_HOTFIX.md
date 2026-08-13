@@ -40,7 +40,7 @@ No toolkit Agent may deploy directly to production, modify production content/da
 | 1. Incident Confirmation | Human incident owner + Planner | None required | Timeline, symptoms, affected roles/users, severity, incident owner | Security/privacy concern, uncertain incident authority, uncontrolled impact |
 | 2. Scope Containment | Human operations owner; Planner advises read-only | None; existing runbooks remain authoritative | Containment action, current blast radius, preserved diagnostic evidence | Any production action lacks authorization or risks destructive effects |
 | 3. Production Impact Assessment | Planner (Level 0) | [Architecture Impact Assessment](../../.github/skills/architecture-impact-assessment/SKILL.md), [Review Helix Dependencies](../../.github/skills/review-helix-dependencies/SKILL.md) as applicable | Affected topology, consumers, content/data, security, rollback and compatibility risks | Cross-system, data-integrity, security, or unknown blast radius |
-| 4. Root Cause / Working Hypothesis | Planner; Validation performs authorized local checks | Applicable review Skills such as [Review Configuration Patch](../../.github/skills/review-sitecore-configuration-patch/SKILL.md), [Detect Serialization Issues](../../.github/skills/detect-serialization-issues/SKILL.md), [Review Solr Configuration](../../.github/skills/review-solr-configuration/SKILL.md) | Observations separated from hypothesis; confidence and unknowns stated | Evidence does not support a safe bounded fix |
+| 4. Root Cause / Working Hypothesis | Planner; Validation performs authorized local checks | Applicable review Skills such as [Review Sitecore Configuration Patch](../../.github/skills/review-sitecore-configuration-patch/SKILL.md), [Detect Sitecore Serialization Issues](../../.github/skills/detect-serialization-issues/SKILL.md), [Review Solr Configuration](../../.github/skills/review-solr-configuration/SKILL.md) | Observations separated from hypothesis; confidence and unknowns stated | Evidence does not support a safe bounded fix |
 | 5. Hotfix Plan | Planner | Applicable existing implementation/validation Skills | Minimal file scope, expected effect, focused Validation, rollback plan/triggers, deferred checks | Plan requires production data/content change, serialization push, or authority above Level 2 |
 | 6. Explicit Human Approval | Human engineering/incident owner | None | Recorded approval of scope, risk, Validation, rollback, and implementer | Approval is absent, ambiguous, or conditions cannot be met |
 | 7. Minimal Implementation | Implementation Agent (maximum Level 2, local only) | Only Skills justified by the plan | Focused diff, tests or checks added where feasible, no unrelated refactoring | Scope expands, local reproduction diverges, destructive/shared/production action needed |
@@ -72,11 +72,11 @@ Use risk-based Validation under the [Validation Specification](../ai-engineering
 flowchart TD
     A["Incident Confirmation"] --> B["Contain Scope"]
     B --> C["Impact and Root-Cause Assessment"]
-    C --> D["Planner: Minimal Hotfix Plan"]
+    C --> D["Sitecore Planner Agent: Minimal Hotfix Plan"]
     D --> G1{"HUMAN GATE 1: Plan Approval"}
     G1 -- Reject / revise --> D
-    G1 -- Approve --> E["Implementation Agent: Local Change"]
-    E --> F["Validation Agent: Focused Validation"]
+    G1 -- Approve --> E["Sitecore Implementation Agent: Local Change"]
+    E --> F["Sitecore Validation Agent: Focused Validation"]
     F --> R["Independent Review"]
     R --> G2{"HUMAN GATE 2: Deployment Approval"}
     G2 -- Reject / revise --> D

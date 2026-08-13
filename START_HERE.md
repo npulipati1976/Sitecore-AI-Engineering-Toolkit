@@ -59,6 +59,10 @@ Record build, test, architecture, Sitecore alignment, diff, and manual-runtime r
 
 Use the [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md) for independent, read-only review. It evaluates Sitecore and Helix alignment, runtime implications, governance, and missing evidence, then reports severity-ranked findings.
 
+## Step 7 — Apply an Enterprise Workflow
+
+Use the [Enterprise Engineering Workflows](docs/workflows/README.md) to compose Context Engineering, the four Agents, applicable Skills, Validation, and Human Approval for a real delivery scenario. Select the workflow that matches the engineering outcome, then adapt its context, evidence, and approval gates to the repository; do not invoke every Skill mechanically.
+
 ## Walk Through an Example
 
 The [End-to-End Sitecore MVC Component Workflow](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md) demonstrates Requirement → Planner → Context → Architecture Impact → Implementation Skill → Serialization and Helix review → Architecture Reviewer → pull request preparation → human runtime Validation.
@@ -74,7 +78,8 @@ It shows the complete process without requiring a full sample application.
 5. [Agent Specification](docs/ai-engineering/AGENT_SPECIFICATION.md)
 6. [Validation Specification](docs/ai-engineering/VALIDATION_SPECIFICATION.md)
 7. [Skills library](docs/skills/README.md)
-8. [MVC Workflow Example](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
+8. [Enterprise Engineering Workflows](docs/workflows/README.md)
+9. [MVC Workflow Example](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
 
 ## Adopting This in an Existing Sitecore Repository
 
