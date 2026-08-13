@@ -99,14 +99,31 @@ Version 0.4 is complete as the Sitecore Engineering Library milestone. Capabilit
 
 ### v0.5 - Enterprise Delivery Workflows
 
-#### Sprint 1 - Core Delivery Workflows
+#### Sprint 1 - Core Delivery Workflows — Complete
 
 - Feature Development workflow
 - Bug Fix / Defect Resolution workflow
 - Production Hotfix workflow with explicit human approval gates
 - Release Readiness workflow and evidence-based release decisions
 
-Sprint 1 composes existing toolkit assets into practical enterprise delivery workflows. Version 0.5 remains in progress; this sprint does not mark the release complete.
+Sprint 1 composes existing toolkit assets into practical enterprise delivery workflows.
+
+#### Sprint 2 - Architecture & Optimization Workflows — Complete
+
+- Platform Upgrade workflow
+- Performance Optimization workflow
+- Security Review workflow
+- Technical Debt Remediation workflow
+
+Sprint 2 composes existing architecture, implementation, Validation, and review capabilities without adding Skills or engineering domains.
+
+#### Sprint 3 - Integration, Stabilization & Release — Planned
+
+- Cross-workflow integration and consistency review
+- Documentation stabilization
+- Version 0.5 release readiness and release notes
+
+Version 0.5 remains in progress and is not complete until Sprint 3 is delivered and reviewed.
 
 ### v0.6 - Validation
 
