@@ -6,6 +6,10 @@
 - [Bug Fix](workflows/BUG_FIX.md)
 - [Production Hotfix](workflows/PRODUCTION_HOTFIX.md)
 - [Release Readiness](workflows/RELEASE_READINESS.md)
+- [Platform Upgrade](workflows/PLATFORM_UPGRADE.md)
+- [Performance Optimization](workflows/PERFORMANCE_OPTIMIZATION.md)
+- [Security Review](workflows/SECURITY_REVIEW.md)
+- [Technical Debt Remediation](workflows/TECHNICAL_DEBT_REMEDIATION.md)
 
 Use this portal to navigate the Sitecore AI Engineering Toolkit. The engineering foundations are tool-neutral where practical; the Copilot section documents the repository's current GitHub-specific customization.
 
