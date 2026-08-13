@@ -1,18 +1,5 @@
 # Documentation
 
-## Enterprise Engineering Workflows
-
-- [Feature Development](workflows/FEATURE_DEVELOPMENT.md)
-- [Bug Fix](workflows/BUG_FIX.md)
-- [Production Hotfix](workflows/PRODUCTION_HOTFIX.md)
-- [Release Readiness](workflows/RELEASE_READINESS.md)
-- [Platform Upgrade](workflows/PLATFORM_UPGRADE.md)
-- [Performance Optimization](workflows/PERFORMANCE_OPTIMIZATION.md)
-- [Security Review](workflows/SECURITY_REVIEW.md)
-- [Technical Debt Remediation](workflows/TECHNICAL_DEBT_REMEDIATION.md)
-
-Use this portal to navigate the Sitecore AI Engineering Toolkit. The engineering foundations are tool-neutral where practical; the Copilot section documents the repository's current GitHub-specific customization.
-
 ## Start Here
 
 New to the toolkit? Begin with **[Start Here](../START_HERE.md)** for a practical adoption path.
@@ -58,6 +45,10 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [Sitecore Implementation Agent](../.github/agents/sitecore-implementation.agent.md) — **Decision Authority Level 2**; executes approved local engineering work
 - [Sitecore Validation Agent](../.github/agents/sitecore-validation.agent.md) — **Decision Authority Level 2**; coordinates authorized local Validation without changing implementation
 
+## Enterprise Engineering Workflows
+
+Use the [Enterprise Engineering Workflows](workflows/README.md) as the canonical index for all eight Core Delivery and Architecture & Optimization workflows.
+
 ## Examples
 
 - [End-to-End Sitecore MVC Component Workflow](examples/SITECORE_MVC_COMPONENT_WORKFLOW.md) — demonstrates the complete toolkit workflow without a sample application
@@ -65,7 +56,7 @@ See the [Skills library](skills/README.md) for authority and Validation details.
 - [Bug Fix Workflow](examples/BUG_FIX_WORKFLOW.md)
 - [Reference implementation guidance](../examples/README.md) — standards for future examples
 
-## Sitecore Engineering
+## Sitecore Engineering Library
 
 ### MVC Engineering
 
@@ -110,6 +101,7 @@ Use the [Validation Specification](ai-engineering/VALIDATION_SPECIFICATION.md) t
 
 ## Releases
 
+- [Version 0.5.0 — Enterprise Engineering Workflows](releases/v0.5.0.md)
 - [Version 0.4 — Sitecore Engineering Library](releases/v0.4.0.md)
 - [v0.3.1 — Repository Polish](releases/v0.3.1.md)
 - [Stability guidance](overview/ROADMAP.md#stability-model)

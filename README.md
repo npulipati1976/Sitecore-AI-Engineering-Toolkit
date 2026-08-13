@@ -5,7 +5,7 @@
 The Sitecore AI Engineering Toolkit is an open-source engineering framework for AI-assisted Sitecore development. It combines Context Engineering, reusable Skills, Agent workflows, Validation practices, architecture guidance, and human governance to help teams use AI with greater consistency and engineering discipline.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release: v0.4.0](https://img.shields.io/badge/Release-v0.4.0-2f6f9f.svg)](docs/releases/v0.4.0.md)
+[![Release: v0.5.0](https://img.shields.io/badge/Release-v0.5.0-2f6f9f.svg)](docs/releases/v0.5.0.md)
 ![Project status: Active Development](https://img.shields.io/badge/Status-Active%20Development-orange.svg)
 ![Sitecore: XM/XP 10.x](https://img.shields.io/badge/Sitecore-XM%2FXP%2010.x-dc291e.svg)
 ![AI Engineering](https://img.shields.io/badge/AI-Engineering-6f42c1.svg)
@@ -45,11 +45,15 @@ See the [Toolkit Architecture](docs/overview/ARCHITECTURE.md) for the complete m
 - [30 Sitecore engineering Skills](docs/skills/README.md)
 - [Sitecore Planner Agent](.github/agents/sitecore-planner.agent.md) and [Sitecore Architecture Reviewer Agent](.github/agents/sitecore-architecture-reviewer.agent.md)
 - [Sitecore Implementation Agent](.github/agents/sitecore-implementation.agent.md) and [Sitecore Validation Agent](.github/agents/sitecore-validation.agent.md)
-- [Enterprise Engineering Workflows](docs/workflows/README.md) for feature development, bug fixes, production hotfixes, and release readiness, plus the [Sitecore MVC example](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
+- [Enterprise Engineering Workflows](docs/workflows/README.md) and the [Sitecore MVC example](docs/examples/SITECORE_MVC_COMPONENT_WORKFLOW.md)
 
 ## Start Here
 
 **[Start Here](START_HERE.md)** is the recommended entry point for new users who want to apply the toolkit to an existing Sitecore repository.
+
+## Enterprise Engineering Workflows
+
+Version 0.5 composes the toolkit's existing Context Engineering model, Agents, Skills, and Validation practices into repeatable enterprise Sitecore delivery workflows. The [Enterprise Engineering Workflows](docs/workflows/README.md) library preserves evidence requirements and Human Approval at high-impact boundaries.
 
 ## Documentation
 
@@ -66,9 +70,9 @@ The [Documentation portal](docs/README.md) is the canonical index. It provides a
 
 ## Project Status
 
-Current release: **v0.4.0 — Sitecore Engineering Library**
+Current release: **v0.5.0 — Enterprise Engineering Workflows**
 
-The toolkit is actively evolving. Core formats and interfaces may continue to improve before v1.0; see the [roadmap](docs/overview/ROADMAP.md) and [v0.4.0 release notes](docs/releases/v0.4.0.md).
+The toolkit is actively evolving. Core formats and interfaces may continue to improve before v1.0; see the [roadmap](docs/overview/ROADMAP.md) and [v0.5.0 release notes](docs/releases/v0.5.0.md).
 
 ## Contributing
 

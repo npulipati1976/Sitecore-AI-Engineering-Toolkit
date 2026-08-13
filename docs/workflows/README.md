@@ -1,6 +1,10 @@
 # Enterprise Engineering Workflows
 
-Enterprise workflows compose the toolkit's existing [Context Engineering](../ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md), [Agents](../ai-engineering/AGENT_SPECIFICATION.md), [Skills](../ai-engineering/SKILL_SPECIFICATION.md), Tools, [Validation](../ai-engineering/VALIDATION_SPECIFICATION.md), and Human Approval into delivery sequences.
+Enterprise workflows compose the toolkit's existing capabilities into repeatable delivery sequences. This page is the canonical index; each workflow defines sequence and ownership while linking to the governing procedures and specifications.
+
+## How Workflows Fit the Toolkit
+
+[Context Engineering](../ai-engineering/CONTEXT_ENGINEERING_SPECIFICATION.md) → [Agents](../ai-engineering/AGENT_SPECIFICATION.md) → [Skills](../ai-engineering/SKILL_SPECIFICATION.md) → Tools → [Validation](../ai-engineering/VALIDATION_SPECIFICATION.md) → Human Approval
 
 ```text
 Engineering Requirement
@@ -25,6 +29,8 @@ Delivery
 Workflows orchestrate existing assets; they do not duplicate Skill procedures. Agents select and invoke only the Skills justified by discovered repository context, remain within their declared Decision Authority, and escalate when the next action exceeds it. Completion requires Validation evidence. Humans retain approval at repository, shared-environment, production, and other high-impact boundaries.
 
 The sequence is adaptable: stages or Skills that are demonstrably not applicable may be omitted when that decision and its evidence are recorded. The governing pattern remains **Context → Plan → Implement → Validate → Review → Human Approval** where applicable.
+
+Across the library, **completion requires evidence**. Validation results use **PASS**, **FAIL**, **BLOCKED**, **NOT RUN**, and **MANUAL VALIDATION REQUIRED**; code generation, build success, test generation, or Agent completion alone does not establish engineering completion.
 
 ## Agent Model
 

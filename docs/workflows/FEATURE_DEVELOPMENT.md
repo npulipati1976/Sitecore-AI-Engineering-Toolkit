@@ -22,7 +22,7 @@ Collect repository instructions, supported build/test commands, Helix ownership 
 | 3. Architecture Impact Assessment | Planner | [Architecture Impact Assessment](../../.github/skills/architecture-impact-assessment/SKILL.md), [Review Helix Dependencies](../../.github/skills/review-helix-dependencies/SKILL.md) | Ownership, dependency, runtime, serialization, configuration, compatibility, and risk findings | Shared Foundation/schema impact, cross-module ambiguity, security or high-impact change |
 | 4. Planning | Planner | Applicable Skills from the [Skills library](../skills/README.md) | Ordered change plan, selected Skills, file scope, Validation plan, assumptions | No safe bounded approach or authority above Level 0 needed to continue planning |
 | 5. Human Plan Approval | Human | None | Recorded approval and conditions when plan risk requires it | Material architecture, scope, risk, or environment decision remains unresolved |
-| 6. Implementation | [Sitecore Implementation Agent](../../.github/agents/sitecore-implementation.agent.md) (maximum Level 2) | As applicable: [Create MVC Component](../../.github/skills/create-sitecore-mvc-component/SKILL.md), [Controller Rendering](../../.github/skills/create-controller-rendering/SKILL.md), [View Rendering](../../.github/skills/create-view-rendering/SKILL.md), [View Model](../../.github/skills/create-view-model/SKILL.md), [Template](../../.github/skills/create-sitecore-template/SKILL.md), [Datasource Structure](../../.github/skills/create-datasource-structure/SKILL.md), [Serialization](../../.github/skills/serialize-sitecore-feature-module/SKILL.md), [Configuration Patch](../../.github/skills/create-sitecore-configuration-patch/SKILL.md), [MVC Unit Tests](../../.github/skills/create-mvc-unit-tests/SKILL.md) | Bounded diff, Skill outputs, implementation notes, recorded deviations | Plan no longer fits, destructive/shared/production action, architecture ambiguity, authority above Level 2 |
+| 6. Implementation | [Sitecore Implementation Agent](../../.github/agents/sitecore-implementation.agent.md) (maximum Level 2) | As applicable: [Create Sitecore MVC Component](../../.github/skills/create-sitecore-mvc-component/SKILL.md), [Create Sitecore Controller Rendering](../../.github/skills/create-controller-rendering/SKILL.md), [Create Sitecore View Rendering](../../.github/skills/create-view-rendering/SKILL.md), [Create Sitecore MVC View Model](../../.github/skills/create-view-model/SKILL.md), [Create Sitecore Template](../../.github/skills/create-sitecore-template/SKILL.md), [Create Sitecore Datasource Structure](../../.github/skills/create-datasource-structure/SKILL.md), [Serialize Sitecore Feature Module](../../.github/skills/serialize-sitecore-feature-module/SKILL.md), [Create Sitecore Configuration Patch](../../.github/skills/create-sitecore-configuration-patch/SKILL.md), [Create MVC Unit Tests](../../.github/skills/create-mvc-unit-tests/SKILL.md) | Bounded diff, Skill outputs, implementation notes, recorded deviations | Plan no longer fits, destructive/shared/production action, architecture ambiguity, authority above Level 2 |
 | 7. Validation | [Sitecore Validation Agent](../../.github/agents/sitecore-validation.agent.md) (maximum Level 2) | Applicable validation Skills, including [Review Test Coverage](../../.github/skills/review-test-coverage/SKILL.md) and [Validate Regression Impact](../../.github/skills/validate-regression-impact/SKILL.md) | Commands, results, status per check, failures, NOT RUN reasons, manual checks | Required check fails, evidence is missing, shared environment is required |
 | 8. Architecture Review | [Sitecore Architecture Reviewer Agent](../../.github/agents/sitecore-architecture-reviewer.agent.md) (Level 0) | Architecture Impact Assessment, Review Helix Dependencies, applicable review Skills | Severity-ranked findings and residual risks | Any unresolved Blocker/High finding or material design drift |
 | 9. Pull Request Preparation | Implementation or Planner within authority; human owns repository action | [Prepare Pull Request](../../.github/skills/prepare-pull-request/SKILL.md) | Reviewable summary, bounded diff, Validation evidence, risks, manual steps | Unrelated changes, missing base, secrets, unresolved findings, Level 3 action without approval |
@@ -47,13 +47,13 @@ The feature is ready for merge only when:
 flowchart TD
     A["Requirement Intake"] --> B["Context Discovery"]
     B --> C["Architecture Impact Assessment"]
-    C --> D["Planner: Plan and select Skills"]
+    C --> D["Sitecore Planner Agent: Plan and select Skills"]
     D --> E{"Human plan approval required?"}
     E -- Yes --> F["Human Plan Approval"]
-    E -- No, record rationale --> G["Implementation Agent"]
+    E -- No, record rationale --> G["Sitecore Implementation Agent"]
     F --> G
-    G --> H["Validation Agent"]
-    H --> I["Architecture Reviewer"]
+    G --> H["Sitecore Validation Agent"]
+    H --> I["Sitecore Architecture Reviewer Agent"]
     I --> J{"Blocker or High findings?"}
     J -- Yes --> D
     J -- No --> K["Prepare Pull Request"]

@@ -73,9 +73,9 @@ flowchart TD
     C --> D["Define and Prioritize Bounded Scope"]
     D --> G{"Human Approval where required"}
     G -- Revise --> D
-    G -- Approve / not required with rationale --> E["Implementation Agent: Refactor / Implement"]
-    E --> V["Validation Agent: Regression Validation"]
-    V --> R["Architecture Reviewer"]
+    G -- Approve / not required with rationale --> E["Sitecore Implementation Agent: Refactor / Implement"]
+    E --> V["Sitecore Validation Agent: Regression Validation"]
+    V --> R["Sitecore Architecture Reviewer Agent"]
     R --> O["Document Explicit Outcome and Remaining Debt"]
 ```
 
